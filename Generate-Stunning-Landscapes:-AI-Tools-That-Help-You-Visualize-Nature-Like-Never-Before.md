@@ -34,7 +34,7 @@ Picture this pencil-paper-pixel journey:
 
 * **Sketch the Space** – Begin with a quick hand drawing or a CAD export of the site.
 * **Upload & Understand** – AIRIlab reads the terrain, circulation paths, and zones automatically.
-* **Select the Scene **– Choose a mood—misty woodland morning, golden desert dusk, or lively spring courtyard.
+* **Select the Scene**– Choose a mood—misty woodland morning, golden desert dusk, or lively spring courtyard.
 * **Render in Real Time** – High-resolution images arrive in minutes, complete with atmospheric lighting and realistic vegetation.
 * **Refine & Reveal** – Use Smart Inpainting to adjust edges, add seating clusters, or change groundcover textures—no need to start over.
 * **Animate the Experience** – Turn a hero view into a gentle video loop showing moving clouds or rippling water.
