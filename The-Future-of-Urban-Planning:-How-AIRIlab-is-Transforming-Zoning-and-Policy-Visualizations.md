@@ -1,3 +1,7 @@
+
+![03](https://github.com/user-attachments/assets/527e50cd-8489-4e11-b2cd-e5f79b742377)
+
+
 **A New Era for Urban Planning**
 By 2050, nearly 7 out of 10 people will live in cities (UN-Habitat). This means billions more residents will depend on planners to deliver housing, infrastructure, transport, and green space. But as cities expand, the complexity of zoning rules, environmental regulations, and urban policy frameworks increases dramatically.
 
