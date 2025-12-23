@@ -2,7 +2,7 @@
 
 In architecture and design, a still image can inspire—but a moving image can immerse. Clients don’t just want to see a floor plan; they want to feel the space: the way light moves through a lobby, how a garden sways in the breeze, or how a skyline transforms from dawn to dusk. Until recently, turning static visuals into professional-grade video required specialized software, long render times, and expensive equipment.
 
-**AIRIlab **changes that reality. With its AI-powered video generation, architects, interior designers, and planners can create cinematic, presentation-ready motion content straight from a browser—no heavy editing suites, no overnight rendering, and no technical expertise required.
+AIRIlab changes that reality. With its AI-powered video generation, architects, interior designers, and planners can create cinematic, presentation-ready motion content straight from a browser—no heavy editing suites, no overnight rendering, and no technical expertise required.
 
 This revolution marks a new era in architectural storytelling—where design intent, atmosphere, and motion come together in one seamless workflow. AIRIlab doesn’t just generate videos; it brings your concepts to life, enabling you to present the emotion behind your architecture.
 
@@ -65,4 +65,4 @@ High-impact video has become essential for architects and designers who want to 
 
 No complex software. No overnight rendering. Just intelligent automation, cinematic results, and effortless storytelling.
 
-If you’re ready to move beyond still imagery and express your designs in motion, AIRIlab is your new creative partner—helping you present like a pro every single time.
+If you’re ready to move beyond still imagery and express your designs in motion, AIRIlab is your new creative partner—helping you present like a pro every single time. https://airilab.com/
